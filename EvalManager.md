@@ -1,0 +1,42 @@
+## Cache
+A concurrency dictionary is used to cache all delegate (compiled lambda expression). At any time you can clear the cache if you feel to much space is used.
+```csharp
+EvalManager.Cache.Clear();
+```
+## DefaultContext
+The default context is the context used in static methods:
+- [Eval.Compile][eval_compile]
+- [Eval.Execute][eval_execute]
+- ["string".Compile][extension_methods]
+- ["string".Execute][extension_methods]
+
+You can change at anytime the default context options or simply create a new one.
+
+> Most of time, you will want to change the default context to register a third party library
+
+```csharp
+EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
+
+// Make member case insensitive (Math.pOW = Math.Pow)
+EvalManager.DefaultContext.BindingFlags =
+    BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.IgnoreCase
+```
+
+## AddLicense
+You have a [PRO License][pro_license]? Great! 
+
+This is the method you are looking for to activate your license.
+```csharp
+string licenseName = //... PRO license name
+string licenseKey = //... PRO license key
+
+EvalManager.AddLicense(licenseName, licenseKey);
+```
+
+[getting_started]: https://github.com/zzzprojects/z.testwebsite2/wiki/Getting-Started
+[eval_compile]: https://github.com/zzzprojects/z.testwebsite2/wiki/Eval-Compile
+[eval_execute]: https://github.com/zzzprojects/z.testwebsite2/wiki/Eval-Execute
+[evalcontext]: https://github.com/zzzprojects/z.testwebsite2/wiki/EvalContext
+[evalmanager]: https://github.com/zzzprojects/z.testwebsite2/wiki/EvalManager
+[extension_methods]: https://github.com/zzzprojects/z.testwebsite2/wiki/Extension-Methods
+[pro_license]: https://github.com/zzzprojects/z.testwebsite2/wiki/PRO-License
