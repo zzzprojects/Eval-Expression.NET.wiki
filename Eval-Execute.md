@@ -19,20 +19,20 @@ Evaluate the code and return a TResult value.
 
 ```csharp
 // Anonymous Type
-int result = Eval.Execute&lt;int&gt;("X + Y", new { X = 1, Y = 2} );
+int result = Eval.Execute<int>("X + Y", new { X = 1, Y = 2} );
 
 // Class Member
 dynamic expandoObject = new ExpandoObject();
 expandoObject.X = 1;
 expandoObject.Y = 2;
-int result = Eval.Execute&lt;int&gt;("X + Y", expandoObject);
+int result = Eval.Execute<int>("X + Y", expandoObject);
 
 // Dictionary Key
-var values = new Dictionary&lt;string, object&gt; {{"X", 1}, {"Y", 2}};
-int result = Eval.Execute&lt;int&gt;("X + Y", values);
+var values = new Dictionary<string, object>() {{"X", 1}, {"Y", 2}};
+int result = Eval.Execute<int>("X + Y", values);
 
 // Argument Position
-int result = Eval.Execute&lt;int&gt;("{0} + {1}", 1, 2);
+int result = Eval.Execute<int>("{0} + {1}", 1, 2);
 ```
 
 ## Eval.Execute
@@ -52,7 +52,7 @@ expandoObject.Y = 2;
 object result = Eval.Execute("X + Y", expandoObject);
 
 // Dictionary Key
-var values = new Dictionary&lt;string, object&gt; {{"X", 1}, {"Y", 2}};
+var values = new Dictionary<string, object>() {{"X", 1}, {"Y", 2}};
 object result = Eval.Execute("X + Y", values);
 
 // Argument Position
