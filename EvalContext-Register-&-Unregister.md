@@ -1,0 +1,76 @@
+By default, all .NET common class/type are already registered.
+
+However, third party class must be registered by you.
+
+## Register
+- _RegisterAlias(string alias, string name)_
+- _RegisterAssembly(param Assembly[])_
+- _RegisterDomainAssemblies()_
+- _RegisterExtensionMethod(param Type[])_
+- _RegisterExtensionMethod(param MethodInfo[])_
+- _RegisterGlobalConstant(string key, object value)_
+- _RegisterGlobalVariable(string key, object value)_
+- _RegisterStaticMember(param Type[])_
+- _RegisterStaticMember(param MemberInfo[])_
+- _RegisterType(param Type[])_
+```csharp
+var context = new EvalContext();
+context.RegisterAlias("Math2", "System.Math");
+context.RegisterAssembly(Assembly.GetEntryAssembly());
+context.RegisterDomainAssemblies();
+context.RegisterExtensionMethod(typeof(Enumerable));
+context.RegisterExtensionMethod(whereMethodInfo, selectMethodInfo)
+context.RegisterGlobalConstant("sessionMax", 1000);
+context.RegisterGlobalVariable("sessionCount", 0);
+context.RegisterStaticMember(typeof(Math), typeof(Int));
+context.RegisterStaticMember(powMemberInfo, RoundMemberInfo);
+context.RegisterType(typeof (bool), typeof(char);
+int result = context.Execute<int>("X + Y", new { X = 1, Y = 2} );
+```
+
+## Unregister
+- _UnregisterAlias(param string[] aliases)_
+- _UnregisterAll_
+- _UnregisterAssembly(param Assembly[])_
+- _UnregisterExtensionMethod(param Type[])_
+- _UnregisterExtensionMethod(param MethodInfo[])_
+- _UnregisterGlobalConstant(param string[] aliases)_
+- _UnregisterGlobalVariable(param string[] aliases)_
+- _UnregisterStaticMember(param Type[])_
+- _UnregisterStaticMember(param MemberInfo[])_
+- _UnregisterType(param Type[])_
+```csharp
+var context = new EvalContext();
+context.UnregisterAssembly(Assembly.GetEntryAssembly());
+context.UnregisterExtensionMethod(typeof(Enumerable));
+context.UnregisterExtensionMethod(whereMethodInfo, selectMethodInfo)
+context.UnregisterGlobalConstant("sessionMax");
+context.UnregisterGlobalVariables("sessionCount");
+context.UnregisterStaticMember(typeof(Math), typeof(Int));
+context.UnregisterStaticMember(powMemberInfo, RoundMemberInfo);
+context.UnregisterType(typeof (bool), typeof(char);
+```
+
+## Alias
+Alias are simply an alias for a specific type, variable or constant.
+
+By example: CustomMath for System.Math
+
+## Static Member
+Static Member allow you to use directly a static member name
+
+```csharp
+var context = new EvalContext();
+context.RegisterStaticMember(typeof(Math), typeof(Int));
+
+var x = Pow(2, 3) // Math.Pow(2, 3) = 8
+var y = MinValue // Int.MinValue
+```
+
+[getting_started]: https://github.com/zzzprojects/z.testwebsite2/wiki/Getting-Started
+[eval_compile]: https://github.com/zzzprojects/z.testwebsite2/wiki/Eval-Compile
+[eval_execute]: https://github.com/zzzprojects/z.testwebsite2/wiki/Eval-Execute
+[evalcontext]: https://github.com/zzzprojects/z.testwebsite2/wiki/EvalContext
+[evalmanager]: https://github.com/zzzprojects/z.testwebsite2/wiki/EvalManager
+[extension_methods]: https://github.com/zzzprojects/z.testwebsite2/wiki/Extension-Methods
+[pro_license]: https://github.com/zzzprojects/z.testwebsite2/wiki/PRO-License
