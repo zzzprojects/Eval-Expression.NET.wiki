@@ -18,7 +18,7 @@
 
 [PRO License][pro_license]
 
-[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
+[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
 [extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
