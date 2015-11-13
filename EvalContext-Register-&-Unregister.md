@@ -3,7 +3,7 @@
 > By default, all .NET common class/type/extension methods are already registered.
 
 ## Register
-**Register informations used in the EvalContext under which the code or expression is compiled.
+**Register informations used in the EvalContext under which the code or expression is compiled.**
 - _RegisterAlias(string alias, string name)_
 - _RegisterAssembly(param Assembly[])_
 - _RegisterDomainAssemblies()_
