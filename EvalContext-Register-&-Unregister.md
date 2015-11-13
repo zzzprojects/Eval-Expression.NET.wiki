@@ -55,7 +55,7 @@ context.UnregisterType(typeof (bool), typeof(char);
 ```
 
 ## Static Member
-Static Member allow you to use directly a static member name
+**Allows to use static member name without qualifying them with their namespace or type name.**
 
 ```csharp
 var context = new EvalContext();
