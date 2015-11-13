@@ -1,8 +1,9 @@
-By default, all .NET common class/type are already registered.
+**Register or unregister informations used for the EvalContext under which the code or expression is compiled.**
 
-However, third party class must be registered by you.
+> By default, all .NET common class/type/extension methods are already registered.
 
 ## Register
+**Register informations used in the EvalContext under which the code or expression is compiled.
 - _RegisterAlias(string alias, string name)_
 - _RegisterAssembly(param Assembly[])_
 - _RegisterDomainAssemblies()_
@@ -29,6 +30,8 @@ int result = context.Execute<int>("X + Y", new { X = 1, Y = 2} );
 ```
 
 ## Unregister
+**Unregister informations used for the EvalContext under which the code or expression is compiled.**
+
 - _UnregisterAlias(param string[] aliases)_
 - _UnregisterAll_
 - _UnregisterAssembly(param Assembly[])_
