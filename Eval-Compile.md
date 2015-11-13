@@ -1,4 +1,4 @@
-Compile the code or expression and return a Delegate (compiled lambda expression).
+**Compile the code or expression and return a Delegate (compiled lambda expression).**
 
 ```csharp
 string code = "Price * Quantity";
