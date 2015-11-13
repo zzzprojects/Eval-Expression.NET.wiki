@@ -10,11 +10,11 @@
 
 [EvalManager][evalmanager]
 
-**EvalContext**
+**Advanced**
 
 - [EvalContext][evalcontext]
-- [Register & Unregister][evalcontext_register_unregister]
-- [Options][evalcontext_options]
+    - [Register & Unregister][evalcontext_register_unregister]
+    - [Options][evalcontext_options]
 
 [PRO License][pro_license]
 
