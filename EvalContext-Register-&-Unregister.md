@@ -54,11 +54,6 @@ context.UnregisterStaticMember(powMemberInfo, RoundMemberInfo);
 context.UnregisterType(typeof (bool), typeof(char);
 ```
 
-## Alias
-Alias are simply an alias for a specific type, variable or constant.
-
-By example: CustomMath for System.Math
-
 ## Static Member
 Static Member allow you to use directly a static member name
 
