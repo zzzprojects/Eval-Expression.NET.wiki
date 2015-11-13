@@ -1,5 +1,3 @@
-## Quick Links
-
 [Getting Started][getting_started]
 
 [Eval.Compile][eval_compile]
