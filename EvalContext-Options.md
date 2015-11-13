@@ -19,7 +19,7 @@ context.UseCache = false;
 > To save memory, you should not cache one time code or expression. Remember that a concurrent dictionary is used to keep all cached delegates.
 
 ## UseCaretForExponent
-**Gets or sets if the caret '^' should be used as an exponent.**
+**Gets or sets if the caret '^' should be used as an exponent operator.**
 
 ```csharp
 var context = new EvalContext() { UseCache = false };
@@ -32,7 +32,7 @@ var exponentValue = = context.Eval("2^3"); // return 8;
 var newExlusiveOrValue = = context.Eval("2^|3"); // return 1;
 ```
 
-> A new operator is also created to use bitwise exclusive-OR operator '^|'
+> A new operator is available to use bitwise exclusive-OR operator '^|'
 
 ## Clone
 **Makes a shallow copy of current EvalContext.**
