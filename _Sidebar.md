@@ -1,4 +1,4 @@
-## Quick Links
+## Menu
 
 [Getting Started][getting_started]
 
