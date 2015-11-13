@@ -1,4 +1,4 @@
-** Keeps the context under which the code or expression is evaluated.**
+**Keeps the context under which the code or expression is compiled.**
 
 Under some circumstances, you may want to create a custom **EvalContext** to change default behavior:
 - Disable the cache
