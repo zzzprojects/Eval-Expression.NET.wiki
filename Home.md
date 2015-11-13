@@ -1,6 +1,7 @@
 **Evaluate, Compile and Execute code and expression in .NET at runtime**
 
 ## Menu
+
 [Getting Started][getting_started]
 
 [Eval.Compile][eval_compile]
@@ -9,13 +10,12 @@
 
 [Extension Methods][extension_methods]
 
-[EvalManager][evalmanager]
-
 **Advanced**
-
 - [EvalContext][evalcontext]
-- [Register & Unregister][evalcontext_register_unregister]
-- [Options][evalcontext_options]
+    - [Compile & Execute][evalcontext_compile_execute]
+	- [Register & Unregister][evalcontext_register_unregister]
+    - [Options][evalcontext_options]
+- [EvalManager][evalmanager]
 
 [PRO License][pro_license]
 
@@ -25,6 +25,7 @@
 [extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
 [evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
 [evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
+[evalcontext_compile_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Compile-&-Execute
 [evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
 [evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
 [pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
