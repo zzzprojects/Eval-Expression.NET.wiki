@@ -24,7 +24,7 @@ EvalManager.DefaultContext.BindingFlags =
     BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.IgnoreCase
 ```
 
-> You can change at anytime the default context options by example to:
+> You can change anytime the default context options by example to:
 - Change member BindingFlags to case insensitive
 - Register extension methods from a third party library
 
