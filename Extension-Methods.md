@@ -1,7 +1,8 @@
 **Compile or Execute code or expression from a string value.**
 
 ## "string".Compile
-**See [Eval.Compile][eval_compile] for more examples.**
+Compile the code or expression from a string value and return a delegate.
+
 - _"string".Compile&lt;TDelegate&gt;()_
 - _"string".Compile&lt;TDelegate&gt;(IEnumerable&lt;string&gt; parameterNames)_
 - _"string".Compile&lt;TDelegate&gt;(params string[] parameterNames)_
@@ -21,6 +22,7 @@ foreach(var item in list)
     totals += compiled(item);
 }
 ```
+> **See [Eval.Compile][eval_compile] for more examples.**
 
 ## "string".Execute
 **See [Eval.Execute][eval_execute] for more examples.**
