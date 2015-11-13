@@ -16,7 +16,7 @@ var context = new EvalContext();
 context.UseCache = false;
 ```
 
-> You should not cache unique code or expression. Remember a Concurrent Dictionary is used to keep all cached delegate, so you will save memory space.
+> To save memory, you should not cache one time code or expression. Remember that Concurrent Dictionary is used to keep all cached delegate.
 
 ## UseCaretForExponent
 **Gets or sets if the caret '^' should be used for exponent**
