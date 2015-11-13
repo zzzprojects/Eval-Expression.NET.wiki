@@ -1,7 +1,7 @@
 **Compile or Execute code or expression from a string value.**
 
 ## "string".Compile
-Compile the code or expression from a string value and return a delegate.
+**Compile the code or expression from a string value and return a delegate.**
 
 - _"string".Compile&lt;TDelegate&gt;()_
 - _"string".Compile&lt;TDelegate&gt;(IEnumerable&lt;string&gt; parameterNames)_
@@ -25,7 +25,7 @@ foreach(var item in list)
 > **See [Eval.Compile][eval_compile] for more examples.**
 
 ## "string".Execute
-** Evaluate and execute the code or expression.**
+**Evaluate and execute the code or expression.**
 
 - _"string".Execute&lt;TResult&gt;()_
 - _"string".Execute&lt;TResult&gt;(object parameters)_
