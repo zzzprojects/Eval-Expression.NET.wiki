@@ -10,7 +10,7 @@ EvalManager.Cache.Clear();
 > You can clear the cache anytime to avoid using too much memory.
 
 ## DefaultContext
-The default context is the context used in static methods:
+**The default context is the context used in static methods:**
 - [Eval.Compile][eval_compile]
 - [Eval.Execute][eval_execute]
 - ["string".Compile][extension_methods]
