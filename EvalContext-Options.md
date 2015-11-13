@@ -41,7 +41,7 @@ var newExlusiveOrValue = = context.Eval("2^|3"); // return 1;
 var context = EvalManager.DefaultContext.Clone();
 ```
 
-> Cloning the object can be useful to copy all options including type already registered.
+> Cloning the object can be useful to copy all options including all types already registered.
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
