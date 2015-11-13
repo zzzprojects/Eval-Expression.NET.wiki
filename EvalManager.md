@@ -16,10 +16,6 @@ EvalManager.Cache.Clear();
 - _["string".Compile][extension_methods]_
 - _["string".Execute][extension_methods]_
 
-You can change at anytime the default context options or simply create a new one.
-
-> Most of time, you will want to change the default context to register a third party library
-
 ```csharp
 EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
 
@@ -27,6 +23,9 @@ EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
 EvalManager.DefaultContext.BindingFlags =
     BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.IgnoreCase
 ```
+
+> You can change at anytime the default context options or simply create a new one.
+Most of time, you will want to change the default context to register a third party library
 
 ## AddLicense
 You have a [PRO License][pro_license]? Great! 
