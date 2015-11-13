@@ -14,7 +14,7 @@ foreach(var item in list)
 > Use **Compile** over **Execute** if you need to evaluate the code or expression multiple times.
 
 ## Eval.Compile&lt;TDelegate&gt;
-**Compile the code or expression and return a delegate TDelegate of type Func or Action to execute.**
+**Compile the code or expression and return a TDelegate of type Func or Action.**
 - _Eval.Compile&lt;TDelegate&gt;(string code)_
 - _Eval.Compile&lt;TDelegate&gt;(string code, IEnumerable&lt;string&gt; parameterNames)_
 - _Eval.Compile&lt;TDelegate&gt;(string code, params string[] parameterNames)_
