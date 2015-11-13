@@ -29,6 +29,18 @@ context.RegisterType(typeof (bool), typeof(char);
 int result = context.Execute<int>("X + Y", new { X = 1, Y = 2} );
 ```
 
+> **Static Member**
+
+> Allows to use static member name without qualifying them with their namespace or type name.
+
+```csharp
+var context = new EvalContext();
+context.RegisterStaticMember(typeof(Math), typeof(Int));
+
+var x = Pow(2, 3) // Math.Pow(2, 3) = 8
+var y = MinValue // Int.MinValue
+```
+
 ## Unregister
 **Unregister information used by the EvalContext under which the code or expression is compiled.**
 
@@ -52,17 +64,6 @@ context.UnregisterGlobalVariables("sessionCount");
 context.UnregisterStaticMember(typeof(Math), typeof(Int));
 context.UnregisterStaticMember(powMemberInfo, RoundMemberInfo);
 context.UnregisterType(typeof (bool), typeof(char);
-```
-
-## Static Member
-**Allows to use static member name without qualifying them with their namespace or type name.**
-
-```csharp
-var context = new EvalContext();
-context.RegisterStaticMember(typeof(Math), typeof(Int));
-
-var x = Pow(2, 3) // Math.Pow(2, 3) = 8
-var y = MinValue // Int.MinValue
 ```
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
