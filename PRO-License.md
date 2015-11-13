@@ -20,8 +20,8 @@ EvalManager.AddLicense(licenseName, licenseKey);
 
 ## Recommendation
 - Use the config file to store your license name and license key.
-- Web App: Use Application_Start in global.asax to activate your license.
-- WinForm App: Use the main thread method to active your license.
+- **Web App:** Use Application_Start in global.asax to activate your license.
+- **WinForm App:** Use the main thread method to active your license.
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
