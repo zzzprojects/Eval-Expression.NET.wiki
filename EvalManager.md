@@ -31,7 +31,7 @@ EvalManager.DefaultContext.BindingFlags =
 ## AddLicense
 You own a **[PRO License][pro_license]**?
 
-**AddLicense is used to activate your license.**
+**AddLicense is used to activate it.**
 
 ```csharp
 string licenseName = //... PRO license name
