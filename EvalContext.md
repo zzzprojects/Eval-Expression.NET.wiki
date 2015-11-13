@@ -1,4 +1,4 @@
-Under some circumstance, you may need to create a custom **EvalContext** to change default behavior:
+Under some circumstances, you may want to create a custom **EvalContext** to change default behavior:
 - Disabled the cache
 - Making member case insensitive
 - Registering a custom type, constant or variable
