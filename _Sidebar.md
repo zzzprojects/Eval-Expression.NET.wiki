@@ -9,11 +9,11 @@
 [Extension Methods][extension_methods]
 
 **Advanced**
-- [EvalManager][evalmanager]
 - [EvalContext][evalcontext]
     - [Compile & Execute][evalcontext_compile_execute]
 	- [Register & Unregister][evalcontext_register_unregister]
     - [Options][evalcontext_options]
+- [EvalManager][evalmanager]
 
 [PRO License][pro_license]
 
