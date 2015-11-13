@@ -14,8 +14,8 @@ foreach(var item in list)
 ```
 
 > **First Parameter Logic**
-- If the first parameter is a class, member name can be directly used.
-- If the first parameter is a dictionary, key can be directly used.
+- If the first parameter is a Class, member name can be used directly.
+- If the first parameter is a Dictionary, key can be used directly.
 
 
 ## Eval.Compile&lt;TDelegate&gt;
