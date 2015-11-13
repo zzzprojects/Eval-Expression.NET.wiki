@@ -32,7 +32,7 @@ var compiled = Eval.Compile<Func<int, int, int>>("X + Y", "X", "Y");
 int result = compiled(1, 2);
 ```
 ## Eval.Compile
-**Compiles the code or expression and return a delegate of type Func to execute.**
+**Compile the code or expression and return a delegate of type Func.**
 - _Eval.Compile(string): **Func&lt;object&gt;**_
 - _Eval.Compile(string, Type type1): **Func&lt;object, object&gt;**_
 - _Eval.Compile(string, Type type1, ... , Type type9): **Func&lt;object, ... , object, object&gt;**_
