@@ -11,7 +11,7 @@ foreach(var item in list)
 }
 ```
 
-You should use **Compile** over **Execute** if you need to evaluate a code or expression multiple times.
+You should use **Compile** over **Execute** if you need to evaluate the code or expression multiple times.
 
 > The first parameter has special logic
 - If the parameter is a dictionary, key name can be directly used.
