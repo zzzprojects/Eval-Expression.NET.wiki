@@ -63,6 +63,7 @@ var types = values.ToDictionary(x => x.Key, x => x.Value.GetType());
 
 var compiled = Eval.Compile("X + Y", types);
 var result = compiled(values);
+```
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
