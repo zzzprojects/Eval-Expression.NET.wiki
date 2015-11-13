@@ -1,7 +1,7 @@
 Under some circumstances, you may want to create a custom **EvalContext** to change default behavior:
-- Disabled the cache
-- Making member case insensitive
-- Registering a custom type, constant or variable
+- Disable the cache
+- Make member case insensitive
+- Register a custom type, constant or variable
 
 You can also inherit from **EvalContext** class to set default value.
 
