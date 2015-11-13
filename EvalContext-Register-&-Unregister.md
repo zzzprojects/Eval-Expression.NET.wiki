@@ -1,9 +1,9 @@
-**Register or unregister informations used for the EvalContext under which the code or expression is compiled.**
+**Register or unregister information used by the EvalContext under which the code or expression is compiled.**
 
 > By default, all .NET common class/type/extension methods are already registered.
 
 ## Register
-**Register informations used in the EvalContext under which the code or expression is compiled.**
+**Register information used by the EvalContext under which the code or expression is compiled.**
 - _RegisterAlias(string alias, string name)_
 - _RegisterAssembly(param Assembly[])_
 - _RegisterDomainAssemblies()_
@@ -30,7 +30,7 @@ int result = context.Execute<int>("X + Y", new { X = 1, Y = 2} );
 ```
 
 ## Unregister
-**Unregister informations used for the EvalContext under which the code or expression is compiled.**
+**Unregister information used by the EvalContext under which the code or expression is compiled.**
 
 - _UnregisterAlias(param string[] aliases)_
 - _UnregisterAll_
