@@ -8,7 +8,7 @@ var price = Eval.Execute&lt;double&gt;(code, orderItem);
 >Use **Execute** over **Compile** if you need to evaluate the code or expression only once.
 
 ## Eval.Execute&lt;TResult&gt;
-Evaluate the code and return a TResult value.
+**Evaluate the code and return a TResult value.**
 - _Eval.Execute&lt;TResult&gt;(string code)_
 - _Eval.Execute&lt;TResult&gt;(string code, object parameters)_
 - _Eval.Execute&lt;TResult&gt;(string code, params object[] parameters)_
@@ -32,7 +32,7 @@ int result = Eval.Execute<int>("{0} + {1}", 1, 2);
 ```
 
 ## Eval.Execute
-Evaluate the code and return an object value.
+**Evaluate the code and return an object value.**
 - _Eval.Execute(string code)_
 - _Eval.Execute(string code, object parameters)_
 - _Eval.Execute(string code, params object[] parameters)_
