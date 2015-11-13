@@ -5,7 +5,7 @@ string code = "Price * Quantity";
 var price = Eval.Execute&lt;double&gt;(code, orderItem);
 ```
 
->Use **Execute** over **Compile** if you need to evaluate only once.
+>Use **Execute** over **Compile** if you need to evaluate the code or expression only once.
 
 ## Eval.Execute&lt;TResult&gt;
 Evaluate the code and return a TResult value.
