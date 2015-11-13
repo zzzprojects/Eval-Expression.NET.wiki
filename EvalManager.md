@@ -7,7 +7,7 @@
 EvalManager.Cache.Clear();
 ```
 
-> At any time you can clear the cache if you feel to much space is used.
+> You can clear the cache anytime to avoid using too much memory.
 
 ## DefaultContext
 The default context is the context used in static methods:
