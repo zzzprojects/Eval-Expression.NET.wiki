@@ -26,7 +26,7 @@ foreach(var item in list)
 }
 ```
 
-> See [Eval.Compile][eval_compile] for more examples.
+> See **[Eval.Compile][eval_compile]** for more examples.
 
 ## Execute
 **Evaluate and execute the code or expression.**
@@ -44,7 +44,7 @@ string code = "Price * Quantity";
 var price = context.Execute<double>(code, orderItem);
 ```
 
-> See [Eval.Execute][eval_execute] for more examples.
+> See **[Eval.Execute][eval_execute]** for more examples.
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
