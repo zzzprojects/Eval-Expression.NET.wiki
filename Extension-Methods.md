@@ -1,9 +1,9 @@
-Extension methods allow to Compile or Execute a code or expression from a string value.
+**Extension methods allow to Compile or Execute a code or expression from a string value.**
 
 > We recommend to always use [Eval.Compile][eval_compile] and [Eval.Execute][eval_execute], but sometime extension methods make the code more fluid.
 
 ## "string".Compile
-See [Eval.Compile][eval_compile] for more examples.
+**See [Eval.Compile][eval_compile] for more examples.**
 - _"string".Compile&lt;TDelegate&gt;()_
 - _"string".Compile&lt;TDelegate&gt;(IEnumerable&lt;string&gt; parameterNames)_
 - _"string".Compile&lt;TDelegate&gt;(params string[] parameterNames)_
@@ -25,7 +25,7 @@ foreach(var item in list)
 ```
 
 ## "string".Execute
-See [Eval.Execute][eval_execute] for more examples.
+**See [Eval.Execute][eval_execute] for more examples.**
 - _"string".Execute&lt;TResult&gt;()_
 - _"string".Execute&lt;TResult&gt;(object parameters)_
 - _"string".Execute&lt;TResult&gt;(params object[] parameters)_
