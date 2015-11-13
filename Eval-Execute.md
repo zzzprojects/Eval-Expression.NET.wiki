@@ -1,11 +1,15 @@
 **Evaluate and execute the code or expression.**
+Use **Execute** over **Compile** if you need to evaluate the code or expression only once.
 
 ```csharp
 string code = "Price * Quantity";
 var price = Eval.Execute&lt;double&gt;(code, orderItem);
 ```
 
->Use **Execute** over **Compile** if you need to evaluate the code or expression only once.
+> **First Parameter Logic**
+- If the first parameter is a Class, member can be used directly.
+- If the first parameter is a Dictionary, key can be used directly.
+
 
 ## Eval.Execute&lt;TResult&gt;
 **Evaluate the code or expression and return a TResult.**
