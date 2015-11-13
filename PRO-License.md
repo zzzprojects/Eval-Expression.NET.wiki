@@ -1,13 +1,14 @@
 ## Free VS Pro
 With the free version comes a month long trial of the pro license to let you evaluate all its functonalities without limits.
 
-Features | FREE Version | [PRO Version](http://eval-expression.net/#pro)
+Features | FREE Version | [PRO Version][pro_external]
 ------------ | :-------------: | :-------------:
 Maximum Characters | 50 | Unlimited
 Commercial License | No | Yes
 Royalty-Free | No | Yes
 Support & Upgrades (1 year) | No | Yes
-Learn more about the [PRO Version](http://eval-expression.net/#pro)
+
+Learn more about the **[PRO Version][pro_external]**
 
 ## Setup License
 ```csharp
@@ -33,4 +34,5 @@ The PRO License must be activated before the first use of the library:
 [evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
 [evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
 [pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
+[pro_external]: http://eval-expression.net/#pro
 [website]: http://eval-expression.net/
