@@ -1,3 +1,5 @@
+** Keeps the context under which the code or expression is evaluated.**
+
 Under some circumstances, you may want to create a custom **EvalContext** to change default behavior:
 - Disable the cache
 - Make member case insensitive
