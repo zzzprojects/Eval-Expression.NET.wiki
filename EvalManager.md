@@ -1,3 +1,5 @@
+**EvalManager keeps static informations.**
+
 ## Cache
 A concurrency dictionary is used to cache all delegate (compiled lambda expression). At any time you can clear the cache if you feel to much space is used.
 ```csharp
