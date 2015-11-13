@@ -3,8 +3,6 @@ Under some circumstances, you may want to create a custom **EvalContext** to cha
 - Make member case insensitive
 - Register a custom type, constant or variable
 
-You can also inherit from **EvalContext** class to set default value.
-
 You can learn more about customization:
 - [Register & Unregister][evalcontext_register_unregister]
 - [Options][evalcontext_options]
