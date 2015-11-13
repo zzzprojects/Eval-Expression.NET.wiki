@@ -1,7 +1,5 @@
 **Extension methods allow to Compile or Execute a code or expression from a string value.**
 
-> We recommend to always use [Eval.Compile][eval_compile] and [Eval.Execute][eval_execute], but sometime extension methods make the code more fluid.
-
 ## "string".Compile
 **See [Eval.Compile][eval_compile] for more examples.**
 - _"string".Compile&lt;TDelegate&gt;()_
