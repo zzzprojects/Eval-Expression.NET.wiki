@@ -18,7 +18,7 @@ string licenseKey = //... PRO license key
 EvalManager.AddLicense(licenseName, licenseKey);
 ```
 
-## Recommandation
+## Recommendation
 - Use the config file to store your license name and license key.
 - Web App: Use Application_Start in global.asax to activate your license.
 - WinForm App: Use the main thread method to active your license.
