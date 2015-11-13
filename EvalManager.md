@@ -29,9 +29,10 @@ EvalManager.DefaultContext.BindingFlags =
 - Register extension methods from a third party library
 
 ## AddLicense
-You have a [PRO License][pro_license]? Great! 
+You own a **[PRO License][pro_license]**?
 
-This is the method you are looking for to activate your license.
+**AddLicense is used to activate your license.**
+
 ```csharp
 string licenseName = //... PRO license name
 string licenseKey = //... PRO license key
