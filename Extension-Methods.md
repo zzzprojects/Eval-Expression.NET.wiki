@@ -25,7 +25,7 @@ foreach(var item in list)
 > See [Eval.Compile][eval_compile] for more examples.
 
 ## "string".Execute
-**Evaluate and execute the code or expression.**
+**Evaluate and execute the code or expression from a string value.**
 
 - _"string".Execute&lt;TResult&gt;()_
 - _"string".Execute&lt;TResult&gt;(object parameters)_
