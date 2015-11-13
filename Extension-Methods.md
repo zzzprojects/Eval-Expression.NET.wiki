@@ -22,7 +22,7 @@ foreach(var item in list)
     totals += compiled(item);
 }
 ```
-> See [Eval.Compile][eval_compile] for more examples.
+> See **[Eval.Compile][eval_compile]** for more examples.
 
 ## "string".Execute
 **Evaluate and execute the code or expression from a string value.**
@@ -39,7 +39,7 @@ string code = "Price * Quantity";
 var price = code.Execute<double>(code, orderItem);
 ```
 
-> See [Eval.Execute][eval_execute] for more examples.
+> See **[Eval.Execute][eval_execute]** for more examples.
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
