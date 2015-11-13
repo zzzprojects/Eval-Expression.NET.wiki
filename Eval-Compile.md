@@ -13,12 +13,6 @@ foreach(var item in list)
 
 Use **Compile** over **Execute** if you need to evaluate the code or expression multiple times.
 
-> The first parameter has special logic
-- If the parameter is a dictionary, key name can be directly used.
-- If the parameter is a class, member name can be directly used.
-
-
-
 ## Eval.Compile&lt;TDelegate&gt;
 Compile the code or expression and return a delegate TDelegate of type Func or Action to execute.
 - _Eval.Compile&lt;TDelegate&gt;(string code)_
