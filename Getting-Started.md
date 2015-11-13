@@ -28,7 +28,7 @@ PM> Install-Package Z.Expressions.Eval
 
 ##Requirement##
 - .NET Framework 4
-- .NET Framework 4.5 (For Async Methods)
+- .NET Framework 4.5 _(For Async Methods)_
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
