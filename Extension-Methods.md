@@ -1,4 +1,4 @@
-**Extension methods allow to Compile or Execute a code or expression from a string value.**
+**Compile or Execute code or expression from a string value.**
 
 ## "string".Compile
 **See [Eval.Compile][eval_compile] for more examples.**
