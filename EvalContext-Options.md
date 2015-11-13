@@ -1,5 +1,5 @@
 ## CacheKeyPrefix
-Gets or sets the cache key prefix used to cache delegate.
+**Gets or sets the cache key prefix used to cache delegate.**
 
 > We recommend to always use a different cache key prefix if you use different options.
 
@@ -8,7 +8,7 @@ var context = new EvalContext();
 context.CacheKey = Guid.NewGuid().ToString();
 ```
 ## UseCache
-Gets or sets if the cache should be used.
+**Gets or sets if the cache should be used.**
 
 > You should not cache unique code or expression. Remember a Concurrent Dictionary is used to keep all cached delegate, so you will save memory space.
 
@@ -17,7 +17,7 @@ var context = new EvalContext();
 context.UseCache = false;
 ```
 ## UseCaretForExponent
-Gets or sets if the caret '^' should be used for exponent
+**Gets or sets if the caret '^' should be used for exponent**
 
 > A new operator is also created to use bitwise exclusive-OR operator '^|'
 
@@ -33,7 +33,7 @@ var newExlusiveOrValue = = context.Eval("2^|3"); // return 1;
 ```
 
 ## Clone
-Makes a shallow copy of current EvalContext.
+**Makes a shallow copy of current EvalContext.**
 
 > Cloning the object can be useful to copy all options including type already registered.
 
