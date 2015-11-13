@@ -1,5 +1,7 @@
+**Compile or Execute code or expression.**
+
 ## Compile
-See [Eval.Compile][eval_compile] for more examples.
+**Compile the code or expression and return a delegate.**
 
 - _Compile&lt;TDelegate&gt;(string code)_
 - _Compile&lt;TDelegate&gt;(string code, IEnumerable&lt;string&gt; parameterNames)_
@@ -23,8 +25,11 @@ foreach(var item in list)
     totals += compiled(item);
 }
 ```
+
+> See [Eval.Compile][eval_compile] for more examples.
+
 ## Execute
-See [Eval.Execute][eval_execute] for more examples.
+**Evaluate and execute the code or expression.**
 - _Execute&lt;TResult&gt;(string code)_
 - _Execute&lt;TResult&gt;(string code, object parameters)_
 - _Execute&lt;TResult&gt;(string code, params object[] parameters)_
@@ -38,6 +43,8 @@ var context = new EvalContext();
 string code = "Price * Quantity";
 var price = context.Execute<double>(code, orderItem);
 ```
+
+> See [Eval.Execute][eval_execute] for more examples.
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
