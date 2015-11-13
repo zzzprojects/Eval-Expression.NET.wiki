@@ -1,4 +1,4 @@
-Contact Us: sales@zzzprojects.com
+Need more info? sales@zzzprojects.com
 
 Website: [http://eval-expression.net/][website]
 
