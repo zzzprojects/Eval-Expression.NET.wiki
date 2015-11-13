@@ -5,8 +5,6 @@ Under some circumstances, you may want to create a custom **EvalContext** to cha
 - Make member case insensitive
 - Register a custom type, constant or variable
 
-> If you create a new EvalContext, we recommend to store the instance in a static variable (for re-use) and change the CacheKeyPrefix.
-
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
