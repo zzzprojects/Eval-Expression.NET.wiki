@@ -1,5 +1,5 @@
 ## CacheKeyPrefix
-**Gets or sets the cache key prefix used to cache delegate.**
+**Gets or sets the cache key prefix used to cache delegates (compiled lambda expression).**
 
 > We recommend to always use a different cache key prefix if you use different options.
 
