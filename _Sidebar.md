@@ -10,7 +10,7 @@
 
 [EvalManager][evalmanager]
 
-**Advanced**
+**EvalContext**
 
 - [EvalContext][evalcontext]
 - [Register & Unregister][evalcontext_register_unregister]
