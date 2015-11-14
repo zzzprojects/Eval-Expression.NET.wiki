@@ -26,7 +26,6 @@ context.RegisterGlobalVariable("sessionCount", 0);
 context.RegisterStaticMember(typeof(Math), typeof(Int));
 context.RegisterStaticMember(powMemberInfo, RoundMemberInfo);
 context.RegisterType(typeof (bool), typeof(char);
-int result = context.Execute<int>("X + Y", new { X = 1, Y = 2} );
 ```
 
 > **Static Member**
@@ -54,6 +53,7 @@ var y = MinValue // Int.MinValue
 - _UnregisterStaticMember(param Type[])_
 - _UnregisterStaticMember(param MemberInfo[])_
 - _UnregisterType(param Type[])_
+
 ```csharp
 var context = new EvalContext();
 context.UnregisterAssembly(Assembly.GetEntryAssembly());
