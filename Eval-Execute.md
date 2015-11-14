@@ -4,7 +4,7 @@ Use **Execute** over **Compile** if you need to evaluate the code or expression 
 
 ```csharp
 string code = "Price * Quantity";
-var price = Eval.Execute&lt;double&gt;(code, orderItem);
+var price = Eval.Execute<decimal>(code, orderItem);
 ```
 
 > **First Parameter Logic**
