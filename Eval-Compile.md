@@ -4,9 +4,9 @@ Use **Compile** over **Execute** if you need to evaluate the code or expression 
 
 ```csharp
 string code = "Price * Quantity";
-var compiled = Eval.Compile<Func<OrderItem, double>>(code);
+var compiled = Eval.Compile<Func<OrderItem, decimal>>(code);
 
-double totals = 0;
+decimal totals = 0;
 foreach(var item in list)
 {
     totals += compiled(item);
