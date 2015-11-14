@@ -17,9 +17,9 @@ var context = new EvalContext();
 // ... context options ...
 
 string code = "Price * Quantity";
-var compiled = context.Compile<Func<OrderItem, double>>(code);
+var compiled = context.Compile<Func<OrderItem, decimal>>(code);
 
-double totals = 0;
+decimal totals = 0;
 foreach(var item in list)
 {
     totals += compiled(item);
@@ -41,7 +41,7 @@ var context = new EvalContext();
 // ... context options ...
 
 string code = "Price * Quantity";
-var price = context.Execute<double>(code, orderItem);
+var price = context.Execute<decimal>(code, orderItem);
 ```
 
 > See **[Eval.Execute][eval_execute]** for more examples.
