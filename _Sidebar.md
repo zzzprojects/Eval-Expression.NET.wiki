@@ -8,6 +8,8 @@
 
 [Extension Methods][extension_methods]
 
+[What's supported?][syntax_supported]
+
 **Advanced**
 - [EvalContext][evalcontext]
     - [Compile & Execute][evalcontext_compile_execute]
@@ -21,6 +23,7 @@
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
 [extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
+[syntax_supported]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Syntax-Supported
 [evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
 [evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
 [evalcontext_compile_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Compile-&-Execute
