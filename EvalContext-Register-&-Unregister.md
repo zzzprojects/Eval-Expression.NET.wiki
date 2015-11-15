@@ -30,7 +30,7 @@ context.RegisterType(typeof (bool), typeof(char);
 
 > **Static Member**
 
-> Allows to use static member name without qualifying them with their namespace or type name.
+> Allows to use static member name without qualifying them with their namespace or type name. Static member is a new feature in C# 6.0.
 
 ```csharp
 var context = new EvalContext();
