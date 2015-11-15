@@ -13,7 +13,7 @@
 - _"string".Compile(params Type[]): **Func&lt;IEnumerable, object&gt;**_
 - _"string".Compile(IDictionary&lt;string, Type&gt;): **Func&lt;IDictionary, object&gt;**_
 ```csharp
-string s= "Price * Quantity";
+string s = "Price * Quantity";
 var compiled = s.Compile<Func<OrderItem, decimal>>(code);
 
 decimal totals = 0;
@@ -35,7 +35,7 @@ foreach(var item in list)
 - _"string".Execute(params object[] parameters)_
 
 ```csharp
-string s= "Price * Quantity";
+string s = "Price * Quantity";
 var price = s.Execute<decimal>(code, orderItem);
 ```
 
