@@ -44,7 +44,7 @@ int result = compiled(1, 2);
 - _Eval.Compile(string, params Type[]): **Func&lt;IEnumerable, object&gt;**_
 - _Eval.Compile(string, IDictionary&lt;string, Type&gt;): **Func&lt;IDictionary, object&gt;**_
 ```csharp
-// Up to 9 parameter types can be used before params overload is used
+// Up to 9 parameters can be used
 var compiled = Eval.Compile("{0} + {1}", typeof(int), typeof(int));
 object result = compiled(1, 2);
 
