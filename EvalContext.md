@@ -5,6 +5,13 @@ Under some circumstances, you may want to create a custom **EvalContext** to cha
 - Make member case insensitive
 - Register a custom type, constant or variable
 
+```csharp
+var context = new EvalContext();
+context.RegisterExtensionMethod(typeof(Z.ExtensionMethods));
+
+bool result = Eval.Execute<bool>("X.In(1, 2, 3)", new { X = 1 });
+```
+
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
