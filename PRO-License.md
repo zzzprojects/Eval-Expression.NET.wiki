@@ -11,6 +11,7 @@ Support & Upgrades (1 year) | No | Yes
 Learn more about the **[PRO Version][pro_external]**
 
 ## Setup License
+Upon purchase completion, an email will be sent with your license key information.
 ```csharp
 string licenseName = //... PRO license name
 string licenseKey = //... PRO license key
