@@ -1,4 +1,4 @@
-**Compile or Execute code or expression from a string value.**
+**Compile or Execute the code or expression from a string value.**
 
 ## "string".Compile
 **Compile the code or expression from a string value and return a delegate.**
