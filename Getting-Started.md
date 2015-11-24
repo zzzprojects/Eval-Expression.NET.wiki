@@ -1,10 +1,10 @@
 ##Evaluate, Compile and Execute C# code and expression at runtime##
 
-*From simple C# expression...*
+*From simple C# math expression...*
 ```csharp
 int result = Eval.Execute<int>("X + Y", new { X = 1, Y = 2});
 ```
-*To complex code.*
+*To complex code to parse.*
 ```csharp
 int result = Eval.Execute<int>(@"
 	var list = new List<int>() { 1..100 };
