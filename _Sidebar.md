@@ -8,7 +8,6 @@
 
 [Extension Methods][extension_methods]
 
-[What's supported?][syntax_supported]
 
 **Advanced**
 - [EvalContext][evalcontext]
@@ -16,6 +15,8 @@
 	- [Register & Unregister][evalcontext_register_unregister]
     - [Options][evalcontext_options]
 - [EvalManager][evalmanager]
+
+[What's supported?][syntax_supported]
 
 [PRO License][pro_license]
 
