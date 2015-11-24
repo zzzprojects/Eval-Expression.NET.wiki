@@ -22,7 +22,7 @@ PM> Install-Package Z.Expressions.Eval
 *FREE Version limited to 50 characters
 
 ##Requirement##
-- .NET Framework 4
+- .NET Framework 4.0
 - .NET Framework 4.5 _(For Async Methods)_
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
