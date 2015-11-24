@@ -1,3 +1,12 @@
+## BindingFlags
+**Gets or sets the binding flags used to resolve members in the compiler.**
+```csharp
+var context = new EvalContext();
+
+// Case-Insensitive
+context.BindingFlags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.FlattenHierarchy | BindingFlags.IgnoreCase;
+```
+
 ## CacheKeyPrefix
 **Gets or sets the cache key prefix used to cache delegates (compiled lambda expression).**
 
