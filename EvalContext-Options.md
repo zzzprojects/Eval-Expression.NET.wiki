@@ -4,7 +4,8 @@
 var context = new EvalContext();
 
 // Case-Insensitive
-context.BindingFlags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.FlattenHierarchy | BindingFlags.IgnoreCase;
+context.BindingFlags = BindingFlags.Public | BindingFlags.NonPublic |
+                       BindingFlags.FlattenHierarchy | BindingFlags.IgnoreCase;
 ```
 
 ## CacheKeyPrefix
