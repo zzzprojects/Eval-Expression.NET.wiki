@@ -36,8 +36,8 @@ context.RegisterType(typeof (bool), typeof(char);
 var context = new EvalContext();
 context.RegisterStaticMember(typeof(Math), typeof(Int));
 
-var x = Pow(2, 3) // Math.Pow(2, 3) = 8
-var y = MinValue // Int.MinValue
+bool result = context.Execute<double>("Pow(2, 3)"); // Math.Pow(2, 3) = 8"
+int result = context.Execute<int>("MinValue"); // Int.MinValue
 ```
 
 ## Unregister
