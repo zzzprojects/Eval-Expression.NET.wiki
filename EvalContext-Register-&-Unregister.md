@@ -56,6 +56,8 @@ int result = context.Execute<int>("MinValue"); // Int.MinValue
 
 ```csharp
 var context = new EvalContext();
+context.UnregisterAlias("Math2");
+context.UnregisterAll();
 context.UnregisterAssembly(Assembly.GetEntryAssembly());
 context.UnregisterExtensionMethod(typeof(Enumerable));
 context.UnregisterExtensionMethod(whereMethodInfo, selectMethodInfo)
