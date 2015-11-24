@@ -3,9 +3,8 @@
 ```csharp
 var context = new EvalContext();
 
-// Case-Insensitive
-context.BindingFlags = BindingFlags.Public | BindingFlags.NonPublic |
-                       BindingFlags.FlattenHierarchy | BindingFlags.IgnoreCase;
+// Make Member Case Insensitive (field, property, method) 
+context.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 ```
 
 ## CacheKeyPrefix
