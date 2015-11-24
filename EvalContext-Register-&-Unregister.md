@@ -1,6 +1,6 @@
 **Register or unregister information used by the EvalContext under which the code or expression is compiled.**
 
-> By default, almost all .NET common class/type/extension methods are already registered.
+> By default, all .NET common class/type/extension methods are already registered.
 
 ## Register
 **Register information used by the EvalContext under which the code or expression is compiled.**
