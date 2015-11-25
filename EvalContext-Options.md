@@ -3,7 +3,7 @@
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
-// Make Member Case Insensitive (field, property, method) 
+// Make member case insensitive (Math.pOW = Math.Pow)
 context.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 ```
 
