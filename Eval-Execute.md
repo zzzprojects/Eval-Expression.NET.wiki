@@ -3,6 +3,7 @@
 Use **Execute** over **Compile** if you need to evaluate the code or expression only once.
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 string code = "Price * Quantity";
 var price = Eval.Execute<decimal>(code, orderItem);
 ```
