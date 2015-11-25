@@ -1,4 +1,4 @@
-**Eval Expression.NET** use the **[Compiler Expression.NET](https://github.com/zzzprojects/Compiler-Expression.NET)** to compile the code. It's the most advanced compiler in the market.
+**Eval Expression.NET** use the **[Compiler Expression.NET](https://github.com/zzzprojects/Compiler-Expression.NET)** to compile the code. It the most advanced compiler in the market.
 
 **Support:**
 - All C# Keywords ([MSDN Documentation](https://msdn.microsoft.com/en-us/library/x53a06bb.aspx))
