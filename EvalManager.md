@@ -1,7 +1,7 @@
 **EvalManager keeps static informations.**
 
 ## Cache
-**A ObjectCache is used to cache all delegates (compiled lambda expression).**
+**An ObjectCache is used to cache all delegates (compiled lambda expression).**
 
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
