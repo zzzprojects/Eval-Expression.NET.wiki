@@ -22,8 +22,7 @@ EvalManager.Cache = MemoryCache.Default;
 EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
 
 // Make member case insensitive (Math.pOW = Math.Pow)
-EvalManager.DefaultContext.BindingFlags =
-    BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.IgnoreCase
+EvalManager.DefaultContext.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 ```
 
 > You can change anytime the default context options by example to:
