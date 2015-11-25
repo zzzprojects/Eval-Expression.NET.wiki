@@ -6,6 +6,7 @@ Under some circumstances, you may want to create a custom **EvalContext** to cha
 - Register a custom type, constant or variable
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 context.RegisterExtensionMethod(typeof(Z.ExtensionMethods));
 
