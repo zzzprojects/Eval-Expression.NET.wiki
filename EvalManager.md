@@ -4,6 +4,7 @@
 **A concurrency dictionary is used to cache all delegates (compiled lambda expression).**
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 EvalManager.Cache.Clear();
 ```
 
@@ -17,6 +18,7 @@ EvalManager.Cache.Clear();
 - _["string".Execute][extension_methods]_
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
 
 // Make member case insensitive (Math.pOW = Math.Pow)
@@ -34,6 +36,7 @@ You own a **[PRO License][pro_license]**?
 **AddLicense is used to activate it.**
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 string licenseName = //... PRO license name
 string licenseKey = //... PRO license key
 
