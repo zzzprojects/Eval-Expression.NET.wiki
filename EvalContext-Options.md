@@ -2,7 +2,6 @@
 **Gets or sets the binding flags to resolve members.**
 ```csharp
 var context = new EvalContext();
-
 // Make Member Case Insensitive (field, property, method) 
 context.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 ```
