@@ -33,6 +33,7 @@ context.RegisterType(typeof (bool), typeof(char);
 > Allows to use static member name without qualifying them with their namespace or type name. Static member is a new feature in C# 6.0.
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 context.RegisterStaticMember(typeof(Math), typeof(Int));
 
@@ -55,6 +56,7 @@ int result = context.Execute<int>("MinValue"); // Int.MinValue
 - _UnregisterType(param Type[])_
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 context.UnregisterAlias("Math2");
 context.UnregisterAll();
