@@ -40,7 +40,7 @@ var exponentValue = = context.Eval("2^3"); // return 8;
 var newExlusiveOrValue = = context.Eval("2^|3"); // return 1;
 ```
 
-> A new operator '^|' is available to use bitwise exclusive-OR operator.
+> A new operator '^|' is available for the bitwise exclusive-OR operator.
 
 ## Clone
 **Makes a shallow copy of current EvalContext.**
