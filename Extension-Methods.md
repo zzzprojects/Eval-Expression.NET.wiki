@@ -13,6 +13,7 @@
 - _"string".Compile(params Type[]): **Func&lt;IEnumerable, object&gt;**_
 - _"string".Compile(IDictionary&lt;string, Type&gt;): **Func&lt;IDictionary, object&gt;**_
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 string s = "Price * Quantity";
 var compiled = s.Compile<Func<OrderItem, decimal>>(code);
 
