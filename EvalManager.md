@@ -11,7 +11,7 @@ EvalManager.Cache = MemoryCache.Default;
 > You can use your own cache provider inheriting from System.Runtime.Caching.ObjectCache
 
 ## DefaultContext
-**Default context is used in static methods:**
+** The default context is used in static methods:**
 - _[Eval.Compile][eval_compile]_
 - _[Eval.Execute][eval_execute]_
 - _["string".Compile][extension_methods]_
