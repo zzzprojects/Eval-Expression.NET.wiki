@@ -3,6 +3,7 @@
 Use **Compile** over **Execute** if you need to evaluate the code or expression multiple times.
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 string code = "Price * Quantity";
 var compiled = Eval.Compile<Func<OrderItem, decimal>>(code);
 
