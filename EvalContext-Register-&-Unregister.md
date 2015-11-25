@@ -15,6 +15,7 @@
 - _RegisterStaticMember(param MemberInfo[])_
 - _RegisterType(param Type[])_
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 context.RegisterAlias("Math2", "System.Math");
 context.RegisterAssembly(Assembly.GetEntryAssembly());
