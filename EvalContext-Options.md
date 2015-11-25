@@ -1,6 +1,7 @@
 ## BindingFlags
 **Gets or sets the binding flags to resolve members.**
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 // Make Member Case Insensitive (field, property, method) 
 context.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
@@ -10,6 +11,7 @@ context.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 **Gets or sets the cache key prefix.**
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 context.CacheKey = Guid.NewGuid().ToString();
 ```
@@ -20,6 +22,7 @@ context.CacheKey = Guid.NewGuid().ToString();
 **Gets or sets if the cache should be used.**
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 context.UseCache = false;
 ```
@@ -30,6 +33,7 @@ context.UseCache = false;
 **Gets or sets if the caret '^' should be used as an exponent operator instead of XOR operator.**
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext() { UseCache = false };
 
 var exclusiveOrValue = context.Eval("2^3"); // return 1;
@@ -46,6 +50,7 @@ var newExlusiveOrValue = = context.Eval("2^|3"); // return 1;
 **Makes a shallow copy of current EvalContext.**
 
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = EvalManager.DefaultContext.Clone();
 ```
 
