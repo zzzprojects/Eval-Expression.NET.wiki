@@ -13,6 +13,7 @@
 - _Compile(string, params Type[]): **Func&lt;IEnumerable, object&gt;**_
 - _Compile(string, IDictionary&lt;string, Type&gt;): **Func&lt;IDictionary, object&gt;**_
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 // ... context options ...
 
@@ -37,6 +38,7 @@ foreach(var item in list)
 - _Execute(string code, object parameters)_
 - _Execute(string code, params object[] parameters)_
 ```csharp
+// using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
 // ... context options ...
 
