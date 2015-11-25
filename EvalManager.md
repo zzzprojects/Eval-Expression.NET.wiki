@@ -1,14 +1,14 @@
 **EvalManager keeps static informations.**
 
 ## Cache
-**A concurrency dictionary is used to cache all delegates (compiled lambda expression).**
+**A ObjectCache is used to cache all delegates (compiled lambda expression).**
 
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
-EvalManager.Cache.Clear();
+EvalManager.Cache = MemoryCache.Default;
 ```
 
-> You can clear the cache anytime to avoid using too much memory.
+> You can use your own cache provider inheriting from System.Runtime.Caching.ObjectCache
 
 ## DefaultContext
 **Default context is used in static methods:**
