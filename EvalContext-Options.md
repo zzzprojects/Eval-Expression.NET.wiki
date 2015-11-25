@@ -1,5 +1,5 @@
 ## BindingFlags
-**Gets or sets the binding flags used to resolve members in the compiler.**
+**Gets or sets the binding flags to resolve members.**
 ```csharp
 var context = new EvalContext();
 
@@ -8,7 +8,7 @@ context.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 ```
 
 ## CacheKeyPrefix
-**Gets or sets the cache key prefix used to cache delegates (compiled lambda expression).**
+**Gets or sets the cache key prefix.**
 
 ```csharp
 var context = new EvalContext();
@@ -28,7 +28,7 @@ context.UseCache = false;
 > To save memory, you should not cache one time code or expression. Remember that a concurrent dictionary is used to keep all cached delegates.
 
 ## UseCaretForExponent
-**Gets or sets if the caret '^' should be used as an exponent operator.**
+**Gets or sets if the caret '^' should be used as an exponent operator instead of XOR operator.**
 
 ```csharp
 var context = new EvalContext() { UseCache = false };
