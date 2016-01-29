@@ -1,14 +1,21 @@
-Need more info? sales@zzzprojects.com
+## More Projects
 
-Website: [http://eval-expression.net/][website]
+**Entity Framework**
+- [Entity Framework Extensions](http://www.zzzprojects.com/products/dotnet-development/entity-framework-extensions/)
+- [Entity Framework Plus](https://github.com/zzzprojects/EntityFramework-Plus)
 
-[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
-[eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
-[eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
-[extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
-[evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
-[evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
-[evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
-[evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
-[pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
-[website]: http://eval-expression.net/
+**Bulk Operations**
+- [NET Entity Framework Extensions](http://www.zzzprojects.com/products/dotnet-development/entity-framework-extensions/)
+- [NET Bulk Operations](http://www.zzzprojects.com/products/dotnet-development/bulk-operations/)
+
+**Expression Evaluator**
+- [Eval SQL.NET](https://github.com/zzzprojects/Eval-SQL.NET)
+- [Eval Expression.NET](https://github.com/zzzprojects/Eval-Expression.NET)
+
+**Others**
+- [Extension Methods Library](https://github.com/zzzprojects/Z.ExtensionMethods/)
+- [LINQ Async](https://github.com/zzzprojects/Linq-AsyncExtensions)
+
+**Need more info?** info@zzzprojects.com
+
+Contact our outstanding customer support for any request. We usually answer within the next business day, hour, or minutes!
