@@ -1,5 +1,4 @@
 ## Predicate
-
 - Deferred
  - SkipWhile
  - TakeWhile
