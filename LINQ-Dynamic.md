@@ -8,6 +8,13 @@ var list3 = list.Where(x => "x > y", new { y = 2 });
 ```
 
 ## Order && Select
+
+```csharp
+var list = new List<int>() { 5, 2, 4, 1, 3 };
+
+var list2 = list.Select(x => "new { y = x + 1 }");
+var list3 = list.OrderByDynamic(x => "new { y = x + 1 }", new { y = 1 });
+```
 ```csharp
 var list = new List<int>() { 5, 2, 4, 1, 3 };
 
