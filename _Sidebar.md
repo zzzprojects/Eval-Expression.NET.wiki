@@ -8,6 +8,7 @@
 
 [Extension Methods][extension_methods]
 
+[LINQ Dynamic][linq_dynamic]
 
 **Advanced**
 - [EvalContext][evalcontext]
@@ -24,6 +25,7 @@
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
 [extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
+[linq_dynamic]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/LINQ-Dynamic
 [syntax_supported]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Syntax-Supported
 [evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
 [evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
