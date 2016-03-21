@@ -1,5 +1,20 @@
 ## Predicate
 
+- Deferred
+ - SkipWhile
+ - TakeWhile
+ - Where
+- Immediate
+ - All
+ - Any
+ - Count
+ - First
+ - FirstOrDefault
+ - Last
+ - LastOrDefault
+ - LongCount
+ - Single
+ - SingleOrDefault
 ```csharp
 var list = new List<int>() { 1, 2, 3, 4, 5 };
 
@@ -8,6 +23,12 @@ var list3 = list.Where(x => "x > y", new { y = 2 });
 ```
 
 ## Order && Select
+ - OrderByDescendingDynamic
+ - OrderByDynamic
+ - SelectDynamic
+ - SelectMany
+ - ThenByDescendingDynamic
+ - ThenByDynamic
 
 ```csharp
 var list = new List<int>() { 5, 2, 4, 1, 3 };
@@ -23,9 +44,11 @@ var list3 = list.OrderByDynamic(x => "x + y", new { y = 1 });
 ```
 
 ## Execute
+- Execute
+- Execute&lt;TResult&gt;
 ```csharp
 var list = new List<int>() { 1, 2, 3, 4, 5 };
 
-var list2 = list.Execute("Where(x => x > 2)");
+var list2 = list.Execute<IEnumerable<int>>("Where(x => x > 2)");
 var list3 = list.Execute("Where(x => x > y"), new { y = 2 });
 ```
