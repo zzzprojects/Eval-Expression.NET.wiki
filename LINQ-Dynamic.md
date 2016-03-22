@@ -1,4 +1,6 @@
 ## Predicate
+All LINQ predicate methods are supported. A string expression which return a Boolean function can be used as parameter.
+
 - Deferred
  - SkipWhile
  - TakeWhile
