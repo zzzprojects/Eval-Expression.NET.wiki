@@ -53,5 +53,5 @@ var list3 = list.OrderByDynamic(x => "x + y", new { y = 1 });
 var list = new List<int>() { 1, 2, 3, 4, 5 };
 
 var list2 = list.Execute<IEnumerable<int>>("Where(x => x > 2)");
-var list3 = list.Execute("Where(x => x > y"), new { y = 2 });
+var list3 = list.Execute("Where(x => x > y).OrderBy(x => x).ToList()", new { y = 2 });
 ```
