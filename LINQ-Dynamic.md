@@ -24,6 +24,8 @@ var list3 = list.Where(x => "x > y", new { y = 2 });
 ```
 
 ## Order && Select
+All LINQ selector and order are supported. Most of them require the “Dynamic” suffix to not override default behavior (Ordering or selecting by a string is valid).
+
  - OrderByDescendingDynamic
  - OrderByDynamic
  - SelectDynamic
