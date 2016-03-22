@@ -47,6 +47,8 @@ var list3 = list.OrderByDynamic(x => "x + y", new { y = 1 });
 ```
 
 ## Execute
+The Execute method is the LINQ Dynamic ultimate methods which let you evaluate and execute a dynamic expression and return the result.
+
 - Execute
 - Execute&lt;TResult&gt;
 ```csharp
