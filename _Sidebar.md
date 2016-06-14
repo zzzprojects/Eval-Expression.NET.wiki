@@ -21,6 +21,10 @@
 
 [PRO License][pro_license]
 
+**Reviews & Comparisons
+- [vs Roslyn](https://github.com/zzzprojects/Eval-Expression.NET/wiki/vs-Roslyn)
+- [vs Open Source Library](https://github.com/zzzprojects/Eval-Expression.NET/wiki/vs-Open-Source-Library)
+
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
