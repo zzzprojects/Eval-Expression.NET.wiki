@@ -1,27 +1,31 @@
-**Compile the code or expression and return a delegate.**
+## Introduction
+The Eval.Compile method allows to compile a C# expression dynamically at runtime and return a delegate (Func or Action).
 
-Use **Compile** over **Execute** if you need to evaluate the code or expression multiple times.
-
+### Example
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
+
 string code = "Price * Quantity";
 var compiled = Eval.Compile<Func<OrderItem, decimal>>(code);
 
 decimal totals = 0;
-foreach(var item in list)
+foreach(var order in orders)
 {
-    totals += compiled(item);
+    totals += compiled(order);
 }
 ```
 
-> **First Parameter Logic**
-- If the first parameter is a Class, member can be used directly.
-
 ## Eval.Compile&lt;TDelegate&gt;
-**Compile the code or expression and return a TDelegate of type Func or Action.**
-- _Eval.Compile&lt;TDelegate&gt;(string code)_
-- _Eval.Compile&lt;TDelegate&gt;(string code, IEnumerable&lt;string&gt; parameterNames)_
-- _Eval.Compile&lt;TDelegate&gt;(string code, params string[] parameterNames)_
+### Problem
+You need to compile a dynamic C# code and return a strongly typed delegate.
+
+### Solution
+Use the generic Eval.Compile method:
+- Eval.Compile&lt;TDelegate&gt;(string code)
+- Eval.Compile&lt;TDelegate&gt;(string code, IEnumerable&lt;string&gt; parameterNames)
+- Eval.Compile&lt;TDelegate&gt;(string code, params string[] parameterNames)
+
+### Example
 ```csharp
 // Delegate Func
 var compiled = Eval.Compile<Func<int, int, int>>("{0} + {1}");
@@ -35,27 +39,34 @@ compiled(1, 2);
 var compiled = Eval.Compile<Func<int, int, int>>("X + Y", "X", "Y");
 int result = compiled(1, 2);
 ```
+
 ## Eval.Compile
-**Compile the code or expression and return a delegate of type Func.**
-- _Eval.Compile(string): **Func&lt;object&gt;**_
-- _Eval.Compile(string, Type type1): **Func&lt;object, object&gt;**_
-- _Eval.Compile(string, Type type1, ... , Type type9): **Func&lt;object, ... , object, object&gt;**_
-- _Eval.Compile(string, IEnumerable&lt;Type&gt;): **Func&lt;IEnumerable, object&gt;**_
-- _Eval.Compile(string, params Type[]): **Func&lt;IEnumerable, object&gt;**_
-- _Eval.Compile(string, IDictionary&lt;string, Type&gt;): **Func&lt;IDictionary, object&gt;**_
+### Problem
+You need to compile a dynamic C# code and return a delegate.
+
+### Solution
+Use the Eval.Compile method:
+- Eval.Compile(string code): Func&lt;object&gt;
+- Eval.Compile(string code, Type type1): Func&lt;object, object&gt;
+- Eval.Compile(string code, Type type1, ... , Type type9): Func&lt;object, ... , object, object&gt;
+- Eval.Compile(string code, IEnumerable&lt;Type&gt; types): Func&lt;IEnumerable, object&gt;
+- Eval.Compile(string code, params Type[] types): Func&lt;IEnumerable, object&gt;
+- Eval.Compile(string code, IDictionary&lt;string, Type&gt; nameTypes): Func&lt;IDictionary, object&gt;
+
+### Example
 ```csharp
-// Up to 9 parameters can be used
+// Overload: Up to 9 parameters can be used
 var compiled = Eval.Compile("{0} + {1}", typeof(int), typeof(int));
 object result = compiled(1, 2);
 
-// Params overload
+// Overload: params Type[]
 var values = new List<int>() {1, 2};
 var types = values.Select(x => x.GetType()).ToArray();
 
 var compiled = Eval.Compile("{0} + {1}", types);
 var result = compiled(values);
 
-// Dictionary
+// Overload: IDictionary<string, Type>
 var values = new Dictionary<string, object> {{"X", 1}, {"Y", 2}};
 var types = values.ToDictionary(x => x.Key, x => x.Value.GetType());
 
@@ -63,13 +74,4 @@ var compiled = Eval.Compile("X + Y", types);
 var result = compiled(values);
 ```
 
-[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
-[eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
-[eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
-[extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
-[evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
-[evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
-[evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
-[evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
-[pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
-[website]: http://eval-expression.net/
+
