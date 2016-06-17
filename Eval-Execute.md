@@ -1,73 +1,94 @@
-**Evaluate and execute the code or expression.**
+## Introduction
+The Eval.Execute method allows to compile and execute a C# expression dynamically at runtime.
 
-Use **Execute** over **Compile** if you need to evaluate the code or expression only once.
-
+### Example
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
-string code = "Price * Quantity";
-var price = Eval.Execute<decimal>(code, orderItem);
+
+var result = Eval.Execute<int>("X*Y", new { X = 2, Y = 3 }); // return 6
 ```
 
-> **First Parameter Logic**
-- If the first parameter is a Class, member can be used directly.
-- If the first parameter is a Dictionary, key can be used directly.
-
-
 ## Eval.Execute&lt;TResult&gt;
-**Evaluate the code or expression and return a TResult.**
-- _Eval.Execute&lt;TResult&gt;(string code)_
-- _Eval.Execute&lt;TResult&gt;(string code, object parameters)_
-- _Eval.Execute&lt;TResult&gt;(string code, params object[] parameters)_
+### Problem
+You need to evaluate a dynamic C# code and return a strongly-typed value.
 
+### Solution
+Use the generic Eval.Execute method:
+- Eval.Execute&lt;TResult&gt;(string code)
+- Eval.Execute&lt;TResult&gt;(string code, object parameters)
+- Eval.Execute&lt;TResult&gt;(string code, params object[] parameters)
+
+### Example
 ```csharp
-// Anonymous Type
+// Parameter: Anonymous Type
 int result = Eval.Execute<int>("X + Y", new { X = 1, Y = 2} );
 
-// Class Member
+// Parameter: Class Member
 dynamic expandoObject = new ExpandoObject();
 expandoObject.X = 1;
 expandoObject.Y = 2;
 int result = Eval.Execute<int>("X + Y", expandoObject);
 
-// Dictionary Key
+// Parameter: Dictionary Key
 var values = new Dictionary<string, object>() {{"X", 1}, {"Y", 2}};
 int result = Eval.Execute<int>("X + Y", values);
 
-// Argument Position
+// Parameter: Argument Position
 int result = Eval.Execute<int>("{0} + {1}", 1, 2);
 ```
 
 ## Eval.Execute
-**Evaluate the code or expression and return an object.**
-- _Eval.Execute(string code)_
-- _Eval.Execute(string code, object parameters)_
-- _Eval.Execute(string code, params object[] parameters)_
+### Problem
+You need to evaluate a dynamic C# code and return a value or nothing.
 
+### Solution
+Use the Eval.Execute method:
+- Eval.Execute(string code)
+- Eval.Execute(string code, object parameters)
+- Eval.Execute(string code, params object[] parameters)
+
+### Example
 ```csharp
-// Anonymous Type
+// Parameter: Anonymous Type
 object result = Eval.Execute("X + Y", new { X = 1, Y = 2} );
 
-// Class Member
+// Parameter: Class Member
 dynamic expandoObject = new ExpandoObject();
 expandoObject.X = 1;
 expandoObject.Y = 2;
 object result = Eval.Execute("X + Y", expandoObject);
 
-// Dictionary Key
+// Parameter: Dictionary Key
 var values = new Dictionary<string, object>() {{"X", 1}, {"Y", 2}};
 object result = Eval.Execute("X + Y", values);
 
-// Argument Position
+// Parameter: Argument Position
 object result = Eval.Execute("{0} + {1}", 1, 2);
 ```
 
-[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
-[eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
-[eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
-[extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
-[evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
-[evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
-[evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
-[evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
-[pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
-[website]: http://eval-expression.net/
+## Eval.Execute Parameter
+### Problem
+You need to evaluate a C# expression dynamically using one or many parameters.
+
+### Solution
+The Eval.Execute method supports all common parameter resolution
+- By Anonymous Type
+- By Class Member
+- By Dictionary
+- By Argument Position
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
