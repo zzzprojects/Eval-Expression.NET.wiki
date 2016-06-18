@@ -36,7 +36,7 @@ var result = Eval.Execute<int>("X*Y", new { X = 2, Y = 3 }); // return 6
 
 The library is FREE up to 50 characters.
 
-### Other Third-Party Library
+### Other Open Source Library
 Free Open Source library has their advantage (being free) but also their disadvantage:
 - Fail on simple expression
 - Limited & Outdated
