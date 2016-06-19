@@ -1,6 +1,6 @@
 ## Introduction
 ### Problem
-You need to resolve an arithmetic/mathematic dynamic expression at runtime.
+You need to evaluate an arithmetic/mathematic dynamic expression at runtime.
 
 ### Solution
 The Eval-Expression.NET can evaluate all C# code dynamically including arithmetic/mathematic.
