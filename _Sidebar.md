@@ -15,8 +15,6 @@
     - [Options][evalcontext_options]
 - [EvalManager][evalmanager]
 
-[What's supported?][syntax_supported]
-
 [PRO License][pro_license]
 
 ---
