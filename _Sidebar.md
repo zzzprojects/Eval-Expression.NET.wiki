@@ -3,8 +3,8 @@
 [Getting Started][getting_started]
 
 **Eval**
-- [Eval.Compile][eval_compile]
 - [Eval.Execute][eval_execute]
+- [Eval.Compile][eval_compile]
 - [Eval Extension Methods][extension_methods]
 - [Eval LINQ Dynamic][linq_dynamic]
 
