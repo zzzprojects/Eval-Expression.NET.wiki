@@ -19,8 +19,6 @@
     - [Options][evalcontext_options]
 - [EvalManager][evalmanager]
 
-[What's supported?][syntax_supported]
-
 [PRO License][pro_license]
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
