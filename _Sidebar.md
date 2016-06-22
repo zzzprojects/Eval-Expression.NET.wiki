@@ -5,8 +5,8 @@
 **Eval**
 - [Eval.Execute][eval_execute]
 - [Eval.Compile][eval_compile]
-- [Eval String Extensions][extension_methods]
 - [Eval Dynamic LINQ][linq_dynamic]
+- [Eval String Extensions][extension_methods]
 
 **Advanced**
 - [EvalContext][evalcontext]
