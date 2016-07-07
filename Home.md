@@ -2,15 +2,15 @@
 
 ## Menu
 
+## Quick Links
+
 [Getting Started][getting_started]
 
-[Eval.Compile][eval_compile]
-
-[Eval.Execute][eval_execute]
-
-[Extension Methods][extension_methods]
-
-[LINQ Dynamic][linq_dynamic]
+**Eval**
+- [Eval.Execute][eval_execute]
+- [Eval.Compile][eval_compile]
+- [Eval Dynamic LINQ][linq_dynamic]
+- [Eval String Extensions][extension_methods]
 
 **Advanced**
 - [EvalContext][evalcontext]
@@ -20,6 +20,15 @@
 - [EvalManager][evalmanager]
 
 [PRO License][pro_license]
+
+---
+
+[Tutorials & Examples][tutorials_examples]
+
+**Reviews & Comparisons**
+- [vs Roslyn](https://github.com/zzzprojects/Eval-Expression.NET/wiki/vs-Roslyn)
+- [vs Open Source Library](https://github.com/zzzprojects/Eval-Expression.NET/wiki/vs-Open-Source-Library)
+- [vs LINQ Dynamic Query Library](https://github.com/zzzprojects/Eval-Expression.NET/wiki/vs-LINQ-Dynamic-Query-Library)
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
@@ -34,4 +43,5 @@
 [evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
 [pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
 [pro_external]: http://eval-expression.net/#pro
+[tutorials_examples]:https://github.com/zzzprojects/Eval-Expression.NET/wiki/Tutorials-&-Examples
 [website]: http://eval-expression.net/
