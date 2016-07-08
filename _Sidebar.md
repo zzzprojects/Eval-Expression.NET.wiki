@@ -19,7 +19,7 @@
 
 ---
 
-**Tutorials & Examples]**
+**Tutorials & Examples**
 - [Arithmetic Math Evaluation](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Arithmetic-Math-Evaluation)
 - [Arithmetic Exponent Operator](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Arithmetic-Exponent-Operator)
 - [Fast Getter & Setter](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Fast-Getter-&-Setter)
