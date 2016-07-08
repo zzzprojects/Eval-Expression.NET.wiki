@@ -29,20 +29,6 @@ EvalManager.DefaultContext.BindingFlags = BindingFlags.IgnoreCase | context.Bind
 - Change member BindingFlags to case insensitive
 - Register extension methods from a third party library
 
-## AddLicense
-You own a **[PRO License][pro_license]**?
-
-**AddLicense is used to activate it.**
-
-```csharp
-// using Z.Expressions; // Don't forget to include this.
-
-string licenseName = //... PRO license name
-string licenseKey = //... PRO license key
-
-EvalManager.AddLicense(licenseName, licenseKey);
-```
-
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
 [eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
 [eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
