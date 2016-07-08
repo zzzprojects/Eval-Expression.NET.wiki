@@ -4,7 +4,7 @@ You are looking for an expression evaluator, but you are not sure which library 
 
 ### Solution
 There is hundreds of expression evaluator libraries, the most common are:
-- [Eval-Expressions.NET](http://eval-expression.net/)
+- [Eval-Expression.NET](http://eval-expression.net/)
 - [Expression Evaluator](https://csharpeval.codeplex.com/)
 - [FLEE](https://fleesharp.codeplex.com/)
 - [NCal](https://ncalc.codeplex.com/)
