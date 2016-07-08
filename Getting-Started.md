@@ -46,7 +46,7 @@ PM> Install-Package Z.Expressions.Eval
 ```
 > FREE Version limited to 50 characters. **PRO Version** unlocked for the current month.
 
-##Requirement##
+##Minimum Requirement##
 - .NET Framework 4.0
 - .NET Framework 4.5 _(For Async Methods)_
 
