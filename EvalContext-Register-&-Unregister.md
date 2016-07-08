@@ -1,19 +1,26 @@
-**Register or unregister information used by the EvalContext under which the code or expression is compiled.**
+### Introduction
+Register and unregister methods allow to add or remove referenced assembly, extension methods, type, constant value and more.
 
-> By default, all .NET common class/type/extension methods are already registered.
+By default, all .NET common class/type/extension methods are already registered.
 
 ## Register
-**Register information used by the EvalContext under which the code or expression is compiled.**
-- _RegisterAlias(string alias, string name)_
-- _RegisterAssembly(param Assembly[])_
-- _RegisterDomainAssemblies()_
-- _RegisterExtensionMethod(param Type[])_
-- _RegisterExtensionMethod(param MethodInfo[])_
-- _RegisterGlobalConstant(string key, object value)_
-- _RegisterGlobalVariable(string key, object value)_
-- _RegisterStaticMember(param Type[])_
-- _RegisterStaticMember(param MemberInfo[])_
-- _RegisterType(param Type[])_
+### Problem
+You want to register an information supported by the EvalContext under which the code or expression is compiled.
+
+### Solution
+Supported Register:
+- RegisterAlias(string alias, string name)
+- RegisterAssembly(param Assembly[])
+- RegisterDomainAssemblies()
+- RegisterExtensionMethod(param Type[])
+- RegisterExtensionMethod(param MethodInfo[])
+- RegisterGlobalConstant(string key, object value)
+- RegisterGlobalVariable(string key, object value)
+- RegisterStaticMember(param Type[])
+- RegisterStaticMember(param MemberInfo[])
+- RegisterType(param Type[])
+
+### Example
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
@@ -29,9 +36,8 @@ context.RegisterStaticMember(powMemberInfo, RoundMemberInfo);
 context.RegisterType(typeof (bool), typeof(char);
 ```
 
-> **Static Member**
-
-> Allows to use static member name without qualifying them with their namespace or type name. Static member is a new feature in C# 6.0.
+### Static Member
+Allows to use static member name without qualifying them with their namespace or type name. A static member is a new feature in C# 6.0.
 
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
@@ -43,19 +49,23 @@ int result = context.Execute<int>("MinValue"); // Int.MinValue
 ```
 
 ## Unregister
-**Unregister information used by the EvalContext under which the code or expression is compiled.**
+### Problem
+You want to unregister an information from the EvalContext under which the code or expression is compiled.
 
-- _UnregisterAlias(param string[] aliases)_
-- _UnregisterAll_
-- _UnregisterAssembly(param Assembly[])_
-- _UnregisterExtensionMethod(param Type[])_
-- _UnregisterExtensionMethod(param MethodInfo[])_
-- _UnregisterGlobalConstant(param string[] aliases)_
-- _UnregisterGlobalVariable(param string[] aliases)_
-- _UnregisterStaticMember(param Type[])_
-- _UnregisterStaticMember(param MemberInfo[])_
-- _UnregisterType(param Type[])_
+### Solution
+Supported Unregister:
+- UnregisterAlias(param string[] aliases)
+- UnregisterAll
+- UnregisterAssembly(param Assembly[])
+- UnregisterExtensionMethod(param Type[])
+- UnregisterExtensionMethod(param MethodInfo[])
+- UnregisterGlobalConstant(param string[] aliases)
+- UnregisterGlobalVariable(param string[] aliases)
+- UnregisterStaticMember(param Type[])
+- UnregisterStaticMember(param MemberInfo[])
+- UnregisterType(param Type[])
 
+### Example
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
 var context = new EvalContext();
@@ -70,14 +80,3 @@ context.UnregisterStaticMember(typeof(Math), typeof(Int));
 context.UnregisterStaticMember(powMemberInfo, RoundMemberInfo);
 context.UnregisterType(typeof (bool), typeof(char);
 ```
-
-[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
-[eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
-[eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
-[extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
-[evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
-[evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
-[evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
-[evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
-[pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
-[website]: http://eval-expression.net/
