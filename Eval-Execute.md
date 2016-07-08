@@ -8,7 +8,7 @@ The Eval.Execute method allows executing a C# expression dynamically at runtime.
 var result = Eval.Execute<int>("X*Y", new { X = 2, Y = 3 }); // return 6
 ```
 
-> Use Execute over Compiler when you need to run the same expression only once.
+> Use Execute over Compiler when you need to run the expression only once.
 
 ## Eval.Execute&lt;TResult&gt;
 ### Problem
