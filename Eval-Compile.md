@@ -15,6 +15,8 @@ foreach(var order in orders)
 }
 ```
 
+> Use Compile over Execute when you need to run the expression multiple times.
+
 ## Eval.Compile&lt;TDelegate&gt;
 ### Problem
 You need to compile a dynamic C# code and return a strongly typed delegate.
