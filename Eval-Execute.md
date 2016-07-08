@@ -1,5 +1,5 @@
 ## Introduction
-The Eval.Execute method allows to compile and execute a C# expression dynamically at runtime.
+The Eval.Execute method allows to execute a C# expression dynamically at runtime.
 
 ### Example
 ```csharp
