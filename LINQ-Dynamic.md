@@ -1,7 +1,7 @@
 ## Introduction
 LINQ (Language Integrated Query) has been introduced in .NET 3.5 and since has been one of the most used features. ORM like Entity Framework takes advantage from this feature and allow you to write type-safe queries.
 
-However, the reality is some of us still need to write LINQ with dynamic query expression.
+However, the reality is some developer still need to write LINQ with dynamic query expression.
 
 The Eval-Expression.NET library makes it possible and very easy by allowing dynamic query with the same syntax as LINQ.
 
