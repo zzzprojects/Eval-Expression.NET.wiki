@@ -1,7 +1,7 @@
 ## Introduction
 The Eval-Expression.NET library allows evaluating, compiling and executing C# code and expression at runtime.
 
-Support nearly everything including:
+It supports nearly everything including:
 - Anonymous Type
 - Extension Methods
 - Generic Type
@@ -44,7 +44,7 @@ Eval-Expression.NET is a lightweight <a href="https://www.nuget.org/packages/Z.E
 ```
 PM> Install-Package Z.Expressions.Eval
 ```
-> FREE Version limited to 50 characters. **PRO Version** unlocked for the current month.
+> FREE Version is limited to 50 characters. **PRO Version** is unlocked for the current month.
 
 ##Minimum Requirement##
 - .NET Framework 4.0
