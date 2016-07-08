@@ -1,8 +1,14 @@
-**EvalManager keeps static informations.**
+## Introduction
+The EvalManager static class keep global configuration shared between evaluation instance.
 
 ## Cache
-**An ObjectCache is used to cache all delegates (compiled lambda expression).**
+### Problem
+You want to use your own cache to cache compiled lambda expression.
 
+### Solution
+You can change the shared cache by any cache inheriting from System.Runtime.Caching.ObjectCache class.
+
+### Example
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
 EvalManager.Cache = MemoryCache.Default;
@@ -11,12 +17,22 @@ EvalManager.Cache = MemoryCache.Default;
 > You can use your own cache provider inheriting from System.Runtime.Caching.ObjectCache
 
 ## DefaultContext
-**The default context is used in static methods:**
-- _[Eval.Compile][eval_compile]_
-- _[Eval.Execute][eval_execute]_
-- _["string".Compile][extension_methods]_
-- _["string".Execute][extension_methods]_
+### Problem
+You want to change default configuration for all evaluations context.
 
+### Solution
+Change default EvalContext configuration to
+ - [Register & Unregister](https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister)
+ - [Change Options](https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options)
+
+The default context is used in static methods:
+- [Eval.Execute](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute)
+- [Eval.Compile](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile)
+- ["string".Execute](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods)
+- ["string".Compile](https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods)
+- [Dynamic LINQ](https://github.com/zzzprojects/Eval-Expression.NET/wiki/LINQ-Dynamic)
+
+### Example
 ```csharp
 // using Z.Expressions; // Don't forget to include this.
 EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
@@ -25,17 +41,3 @@ EvalManager.DefaultContext.RegisterExtensionMethod(typeof(Z.ExtensionMethods))
 EvalManager.DefaultContext.BindingFlags = BindingFlags.IgnoreCase | context.BindingFlags
 ```
 
-> You can change anytime the default context options by example to:
-- Change member BindingFlags to case insensitive
-- Register extension methods from a third party library
-
-[getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Home
-[eval_compile]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Compile
-[eval_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Eval-Execute
-[extension_methods]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Extension-Methods
-[evalmanager]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalManager
-[evalcontext]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext
-[evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
-[evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
-[pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
-[website]: http://eval-expression.net/
