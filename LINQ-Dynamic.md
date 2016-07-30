@@ -95,5 +95,5 @@ The Execute method is the Eval Dynamic LINQ ultimate methods which let you evalu
 var list = new List<int>() { 1, 2, 3, 4, 5 };
 
 var list2 = list.Execute<List<int>>("Where(x => x > 2).OrderBy(x => x).ToList()");
-var list3 = list.Execute("Where(x => x > y).OrderBy(x => x).ToList()", new { y = 2 });
+var list3 = list.Execute<List<int>>("Where(x => x > y).OrderBy(x => x).ToList()", new { y = 2 });
 ```
