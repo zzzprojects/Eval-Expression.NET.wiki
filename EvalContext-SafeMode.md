@@ -1,0 +1,17 @@
+## SafeMode
+
+### Problem
+You want to allow your users to create and evaluate some generic expression. However, you need to limit access on what user can do!
+
+### Solution
+Use the **SafeMode** property
+
+##### Example
+```csharp
+var context = new EvalContext();
+context.SafeMode = true;
+context.UnregisterAll();
+context.RegisterDefaultAliasSafe();
+
+return context.Eval("1+2");
+```
