@@ -11,8 +11,9 @@
 **Advanced**
 - [EvalContext][evalcontext]
     - [Compile & Execute][evalcontext_compile_execute]
-	- [Register & Unregister][evalcontext_register_unregister]
+    - [Register & Unregister][evalcontext_register_unregister]
     - [Options][evalcontext_options]
+    - [SafeMode][evalcontext_safemode]
 - [EvalManager][evalmanager]
 
 [PRO License][pro_license]
@@ -42,6 +43,7 @@
 [evalcontext_compile_execute]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Compile-&-Execute
 [evalcontext_register_unregister]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Register-&-Unregister
 [evalcontext_options]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-Options
+[evalcontext_safemode]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/EvalContext-SafeMode
 [pro_license]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/PRO-License
 [pro_external]: http://eval-expression.net/#pro
 [tutorials_examples]:https://github.com/zzzprojects/Eval-Expression.NET/wiki/Tutorials-&-Examples
