@@ -22,6 +22,8 @@ The license name and key can be directly be added in the app.config or web.confi
 
 > ENSURE to always test the license the first time you setup it
 
+> Require >= v1.0.32
+
 ## Setup License from code
 Upon purchase completion, an email will be sent with your license key information.
 ```csharp
