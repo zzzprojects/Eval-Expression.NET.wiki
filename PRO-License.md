@@ -46,10 +46,9 @@ EvalManager.AddLicense(licenseName, licenseKey);
 ## How can I check if my license is valid?
 The validate method allow you to know whether your license is valid or not.
 ```csharp
-if(!Z.Expressions.EvalManager.ValidateLicense.ValidateLicense())
+string licenseErrorMessage;
+if (!Z.Expressions.EvalManager.ValidateLicense.ValidateLicense(out licenseErrorMessage))
 {
-   throw new Exception("Invalid License!");
+    throw new Exception(licenseErrorMessage);
 }
-
-
 ```
