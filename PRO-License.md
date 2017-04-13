@@ -1,4 +1,4 @@
-## Free VS Pro
+## PRO Version & Free Trial
 Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
 
 | Features | [PRO Version](http://eval-expression.net/#pro) |
