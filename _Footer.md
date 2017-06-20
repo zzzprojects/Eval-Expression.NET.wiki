@@ -14,7 +14,7 @@
 
 **Utilities**
 - [Extension Methods Library](https://github.com/zzzprojects/Z.ExtensionMethods/)
-- [Html Agility Pack](http://html-agility-pack.net/)cts/Linq-AsyncExtensions)
+- [Html Agility Pack](http://html-agility-pack.net/)
 
 **Need more info?** info@zzzprojects.com
 
