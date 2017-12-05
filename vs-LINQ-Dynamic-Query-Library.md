@@ -24,9 +24,9 @@ var list3 = list.Where(x => "x > y", new { y = 2 });
 
 | Features | Eval-Expression.NET | Dynamic LINQ |
 | --- | --- | --- |
-| OrderBy | `.OrderByDynamic("x => x.P1")` | `.OrderBy("P1")` |
-| Select | `.SelectDynamic("x => new {Y = x.P1, x.P2}")` | `.Select(new(P1 as Y, P2)`|
-| Where | `.Where("x => x.P1 == 1 && x.P2 == 2")` | `.Where("P1 = 1 and P2 = 2")` |
+| OrderBy | `.OrderByDynamic(x => "x.P1")` | `.OrderBy("P1")` |
+| Select | `.SelectDynamic(x => "new {Y = x.P1, x.P2}")` | `.Select(new(P1 as Y, P2)`|
+| Where | `.Where(x => "x.P1 == 1 && x.P2 == 2")` | `.Where("P1 = 1 and P2 = 2")` |
 
 The main difference between both library is **[Eval-Expression.NET](http://eval-expression.net/)** use the same syntax as LINQ while **LINQ Dynamic Query Library** uses it own syntax.
 
